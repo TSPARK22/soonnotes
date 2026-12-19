@@ -1,6 +1,6 @@
 # SoonNotes 개인정보 처리방침 / Privacy Policy
 
-시행일 / Effective date: 2026-11-08  
+시행일 / Effective date: 2026-12-19  
 운영자 / Operator: Teson Park  
 문의 / Contact: silvers-mildews4r@icloud.com
 
@@ -8,7 +8,7 @@
 
 ### 1. 개발자가 수집하는 정보
 SoonNotes의 개발자는 **개인정보를 수집하지 않습니다.** 회원가입·로그인이 없고, 개발자 서버가 없으며, 개발자가 쓰는 분석 도구도
-없습니다. 노트와 PDF의 내용은 개발자나 광고 회사를 포함한 어떤 제3자에게도 전송되지 않습니다.
+없습니다. 노트, PDF, 책갈피, 내 속지의 내용은 개발자나 광고 회사를 포함한 어떤 제3자에게도 전송되지 않습니다.
 
 ### 2. 광고를 위해 Google이 처리하는 정보 (iPhone·iPad 버전)
 iPhone·iPad 버전은 Google AdMob 광고를 표시합니다. 광고를 불러오면 앱에 포함된 Google Mobile Ads SDK와 User Messaging
@@ -34,18 +34,22 @@ Platform SDK가 아래 정보를 Google로 보냅니다. Mac 버전에는 광고
 ### 3. 기기와 사용자의 iCloud에만 저장되는 정보
 아래 정보는 개발자에게 전송되지 않습니다.
 - **노트와 PDF**: 기기 안(앱 저장소)에 저장됩니다. 사용자가 iCloud 저장소를 고르면 사용자의 iCloud Drive(Apple이 운영)에
-  저장되며, 이때는 Apple의 개인정보 처리방침이 적용됩니다.
+  저장되며, 이때는 Apple의 개인정보 처리방침이 적용됩니다. 책갈피와 책갈피 이름도 PDF 파일 내부에만 저장됩니다.
+- **내 속지**: 사용자가 PDF 페이지·이미지·노트 페이지로 저장한 속지 파일은 이 기기 안 앱 저장소에 보관됩니다.
 - **동기화 저장소**: 사용자가 동기화 저장소를 만들면 노트를 사용자가 직접 고른 iCloud Drive 폴더에 복사·동기화합니다.
   저장소 이름, 연결된 폴더 이름, 켜짐/꺼짐 상태는 같은 iCloud 계정의 다른 기기와 공유되도록 iCloud 키-값 저장소(Apple 운영)에
   저장됩니다. 폴더 접근 권한(보안 범위 북마크)은 각 기기에만 저장됩니다.
 - **외부에서 연 PDF**: 사용자가 고른 파일의 위치(보안 범위 북마크)만 기기에 기억합니다.
-- **앱 설정**: 보기 방식, 사이드바 표시, "오늘 하루 그만 보기" 날짜 등은 기기의 앱 설정(UserDefaults)에 저장됩니다.
+- **앱 설정**: 보기·넘기기 방식(가로/세로 스크롤, 양면 보기, 확대 축 고정 등), 사이드바 표시, "오늘 하루 그만 보기" 날짜 등은 기기의 앱 설정(UserDefaults)에 저장됩니다.
 - **문제 진단 기록**: 필기 도구 문제를 고치기 위한 간단한 동작 기록(노트 내용 없음)을 기기 안 앱 저장소에 최대 약 120KB까지
   남기며, 외부로 전송하지 않습니다.
 
 ### 4. 접근하지 않는 정보
-카메라, 마이크, GPS 위치, 연락처, 사진 보관함 전체, 건강 정보에 접근하지 않습니다. PDF 파일과 폴더는 사용자가 시스템 선택기에서
-직접 고른 항목에만 접근합니다.
+카메라, 마이크, GPS 위치, 연락처, 사진 보관함 전체, 건강 정보에 접근하지 않습니다. PDF·EPUB·사진 파일과 폴더는 사용자가 시스템
+선택기(파일 선택기, 사진 선택 창)에서 직접 고른 항목에만 접근합니다.
+- **사진**: 사진을 노트 페이지로 만들 때 그림만 옮기며, 촬영 위치·기기 정보 같은 사진 정보(EXIF)는 노트에 남기지 않습니다.
+- **EPUB**: 전자책은 기기 안에서만 페이지로 변환되며, 책 안에 외부 인터넷 주소(이미지·글꼴·스타일 등)가 있어도 불러오지 않습니다.
+  DRM(복제 방지)이 걸린 전자책은 열지 않습니다.
 
 ### 5. 제3자 제공 및 처리 위탁
 2항의 광고 정보가 Google에 전달되는 것 외에는 제3자에게 제공하지 않습니다. 사용자가 공유 기능(공유 시트)으로 직접 파일을
@@ -96,7 +100,8 @@ SoonNotes는 만 14세 미만 아동을 대상으로 하지 않으며, 아동의
 ## English
 
 **The developer does not collect personal data.** There is no account, no developer server, and no analytics tool used by the
-developer. The contents of your notes and PDFs are never sent to the developer or to any third party, including ad companies.
+developer. The contents of your notes, PDFs, bookmarks, and custom papers are never sent to the developer or to any third party,
+including ad companies.
 
 **Ads (iPhone and iPad only).** The iPhone and iPad versions show Google AdMob ads. When an ad is requested, the Google Mobile
 Ads SDK and User Messaging Platform SDK send Google: a device identifier (the advertising identifier/IDFA only if you allow
@@ -110,16 +115,20 @@ Apple's "Allow tracking" prompt appears when you first use the app; if you decli
 every feature keeps working. You can change this any time in iOS Settings > Privacy & Security > Tracking. The Mac version has
 no ads and does not include these SDKs. The app is not distributed in the EEA or the UK.
 
-**On your device and in your iCloud.** Notes and PDFs stay on your device or, if you choose iCloud storage, in your own iCloud
-Drive (operated by Apple, subject to Apple's privacy policy). If you create a synced storage, notes are copied to an iCloud Drive
-folder you pick, and the storage's name, folder name and on/off state are shared with your other devices through Apple's iCloud
-key-value store; folder access permissions (bookmarks) stay on each device. For files you open from elsewhere, the app only
-remembers the location of the file you picked. App settings are stored locally in UserDefaults. A small troubleshooting log for
-the pen tools (no note content, up to about 120 KB) is kept on the device and never sent anywhere.
+**On your device and in your iCloud.** Notes and PDFs (including page bookmarks and their names) stay on your device or, if you
+choose iCloud storage, in your own iCloud Drive (operated by Apple, subject to Apple's privacy policy). Custom papers you save stay
+on your device. If you create a synced storage, notes are copied to an iCloud Drive folder you pick, and the storage's name,
+folder name and on/off state are shared with your other devices through Apple's iCloud key-value store; folder access permissions
+(bookmarks) stay on each device. For files you open from elsewhere, the app only remembers the location of the file you picked.
+App settings (such as viewer layout, scroll direction, and zoom axis lock) are stored locally in UserDefaults. A small
+troubleshooting log for the pen tools (no note content, up to about 120 KB) is kept on the device and never sent anywhere.
 
-The app does not access the camera, microphone, GPS location, contacts, or your whole photo library, and reads PDF files and folders
-only when you pick them in the system picker. Apart from the ad data above, nothing is shared with third parties unless you send a
-file yourself via the Share sheet. You can delete your data by deleting the app or the files (and manage iCloud files in iCloud
-Drive settings), and manage Google ad settings at https://myadcenter.google.com. The app is not directed at children under 14.
-Privacy officer and contact: Teson Park, silvers-mildews4r@icloud.com. Changes to this policy will be posted here with a new
-effective date.
+The app does not access the camera, microphone, GPS location, contacts, or your whole photo library, and reads PDF, EPUB and photo
+files and folders only when you pick them in the system file or photo picker. A photo turned into a page keeps only the picture, not
+its metadata (EXIF, such as where it was taken). EPUB books are converted on the device only; web addresses inside a book (images,
+fonts, styles) are never loaded, and DRM-protected books are not opened. Apart from the ad data above, nothing is shared with third
+parties unless you send a file yourself via the Share sheet. You can delete your data by deleting the app or the files (and manage
+iCloud files in iCloud Drive settings), and manage Google ad settings at https://myadcenter.google.com. The app is not directed at
+children under 14. Privacy officer and contact: Teson Park, silvers-mildews4r@icloud.com. Changes to this policy will be posted here
+with a new effective date.
+````
