@@ -1,6 +1,6 @@
 # SoonNotes 개인정보 처리방침 / Privacy Policy
 
-시행일 / Effective date: 2026-12-19  
+시행일 / Effective date: 2026-12-21  
 운영자 / Operator: Teson Park  
 문의 / Contact: silvers-mildews4r@icloud.com
 
@@ -29,12 +29,13 @@ Platform SDK가 아래 정보를 Google로 보냅니다. Mac 버전에는 광고
   언제든 바꿀 수 있습니다(앱의 설정 > 정보 > "추적 설정 열기"로 바로 이동). 거부해도 앱의 모든 기능을 똑같이 쓸 수 있습니다.
 - 이 정보는 Google의 개인정보 처리방침(https://policies.google.com/privacy)에 따라 처리됩니다. 개발자는 이 정보를 받거나
   보관하지 않으며, AdMob 화면에서 개인을 알아볼 수 없는 집계 통계(노출 수, 수익 등)만 볼 수 있습니다.
-- 이 앱은 유럽경제지역(EEA)·영국에는 배포하지 않습니다.
+- 이 앱은 유럽경제지역(EEA)·영국·스위스에는 배포하지 않습니다.
 
 ### 3. 기기와 사용자의 iCloud에만 저장되는 정보
 아래 정보는 개발자에게 전송되지 않습니다.
 - **노트와 PDF**: 기기 안(앱 저장소)에 저장됩니다. 사용자가 iCloud 저장소를 고르면 사용자의 iCloud Drive(Apple이 운영)에
   저장되며, 이때는 Apple의 개인정보 처리방침이 적용됩니다. 책갈피와 책갈피 이름도 PDF 파일 내부에만 저장됩니다.
+  필기·책갈피·책갈피 이름은 PDF 파일 안에 들어 있으므로, 사용자가 PDF를 공유하거나 다른 곳에 저장하면 그 파일과 함께 전달됩니다.
 - **내 속지**: 사용자가 PDF 페이지·이미지·노트 페이지로 저장한 속지 파일은 이 기기 안 앱 저장소에 보관됩니다.
 - **동기화 저장소**: 사용자가 동기화 저장소를 만들면 노트를 사용자가 직접 고른 iCloud Drive 폴더에 복사·동기화합니다.
   저장소 이름, 연결된 폴더 이름, 켜짐/꺼짐 상태는 같은 iCloud 계정의 다른 기기와 공유되도록 iCloud 키-값 저장소(Apple 운영)에
@@ -113,10 +114,11 @@ Google processes this data outside Korea (e.g. the United States); it is sent ov
 requested. The developer neither receives nor stores it and only sees aggregate, non-identifying statistics in AdMob.
 Apple's "Allow tracking" prompt appears when you first use the app; if you decline, only non-personalized ads are shown and
 every feature keeps working. You can change this any time in iOS Settings > Privacy & Security > Tracking. The Mac version has
-no ads and does not include these SDKs. The app is not distributed in the EEA or the UK.
+no ads and does not include these SDKs. The app is not distributed in the EEA, the UK, or Switzerland.
 
 **On your device and in your iCloud.** Notes and PDFs (including page bookmarks and their names) stay on your device or, if you
-choose iCloud storage, in your own iCloud Drive (operated by Apple, subject to Apple's privacy policy). Custom papers you save stay
+choose iCloud storage, in your own iCloud Drive (operated by Apple, subject to Apple's privacy policy). Handwriting, bookmarks
+and bookmark names are stored inside the PDF file, so they go along with it when you share or export that file. Custom papers you save stay
 on your device. If you create a synced storage, notes are copied to an iCloud Drive folder you pick, and the storage's name,
 folder name and on/off state are shared with your other devices through Apple's iCloud key-value store; folder access permissions
 (bookmarks) stay on each device. For files you open from elsewhere, the app only remembers the location of the file you picked.
@@ -131,4 +133,3 @@ parties unless you send a file yourself via the Share sheet. You can delete your
 iCloud files in iCloud Drive settings), and manage Google ad settings at https://myadcenter.google.com. The app is not directed at
 children under 14. Privacy officer and contact: Teson Park, silvers-mildews4r@icloud.com. Changes to this policy will be posted here
 with a new effective date.
-````
